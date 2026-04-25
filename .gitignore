@@ -1,0 +1,14 @@
+﻿__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+data/pbp_data.csv
+data/features.csv
+models/win_prob_model.pkl
+models/calibration_plot.png
+!models/model_metadata.json
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
